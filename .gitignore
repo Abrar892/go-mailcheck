@@ -1,0 +1,7 @@
+# Binaries
+mailcheck
+*.exe
+
+# Go build cache / test artifacts
+*.test
+*.out
